@@ -14,7 +14,7 @@ public class UsuarioSteps {
 
     @Dado("que eu tenha um payload de usuário valido")
     public void criarPayloadUsuario() {
-        payload = UserPayload.novoUsuario("Felipe", "Trindade", 35);
+        payload = UserPayload.user("Felipe", "Trindade", 35);
     }
 
     @Quando("eu envio uma requisição para criar um usuário")

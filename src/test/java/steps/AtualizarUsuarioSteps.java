@@ -14,7 +14,7 @@ public class AtualizarUsuarioSteps {
 
     @Dado("que possuo dados validos para atualização do usuário")
     public void quePossuoDadosValidosParaAtualizaçãoDoUsuário() {
-        payload = UserPayload.atualizarUsuario("Carlos", "Silva", 30 );
+        payload = UserPayload.user("Carlos", "Silva", 30 );
     }
 
     @Quando("eu envio uma requisição para atualizar o usuário com o id {int}")
